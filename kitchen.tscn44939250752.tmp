@@ -1,0 +1,189 @@
+[gd_scene format=3 uid="uid://do7p7cogpnsi7"]
+
+[ext_resource type="Texture2D" uid="uid://b732vycdi37y6" path="res://art/7140.png" id="1_vloss"]
+[ext_resource type="Script" uid="uid://g3fyfwwkfmsn" path="res://kitchen.gd" id="1_xnsi2"]
+[ext_resource type="Script" uid="uid://cp48s5vhb4y3h" path="res://pizza.gd" id="2_g8uxm"]
+[ext_resource type="Texture2D" uid="uid://l7gxr3kjn6mb" path="res://art/plate.png" id="2_xsyy8"]
+[ext_resource type="Texture2D" uid="uid://t5u1uqg2ab4i" path="res://art/dough.png" id="3_kdutl"]
+[ext_resource type="Script" uid="uid://dd00kcqfbb87" path="res://serve_box.gd" id="4_0ip1g"]
+[ext_resource type="Texture2D" uid="uid://dj0gc413yafys" path="res://art/bowl.png" id="4_kdutl"]
+[ext_resource type="Script" uid="uid://bt0d5y5wss436" path="res://dough_bowl.gd" id="5_f16ov"]
+[ext_resource type="Script" uid="uid://byg5wt32iy6r3" path="res://ingredient_bowl.gd" id="7_f16ov"]
+[ext_resource type="Script" uid="uid://d0cvu1st6y4b4" path="res://oven.gd" id="8_r0fwo"]
+[ext_resource type="Texture2D" uid="uid://dme46dmsc0qca" path="res://art/time.png" id="9_0ip1g"]
+[ext_resource type="Script" uid="uid://bmv78rbnevf8g" path="res://trash.gd" id="11_efyc0"]
+
+[node name="Control" type="Control" unique_id=933288073]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xnsi2")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1185661433]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+texture = ExtResource("1_vloss")
+
+[node name="Oven" type="Control" parent="." unique_id=880426621]
+anchors_preset = 0
+offset_right = 109.0
+offset_bottom = 72.0
+script = ExtResource("8_r0fwo")
+
+[node name="TimerBar" type="TextureRect" parent="." unique_id=1811495962]
+layout_mode = 0
+offset_left = -20.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 69.0
+mouse_filter = 2
+texture = ExtResource("9_0ip1g")
+
+[node name="Fill" type="ColorRect" parent="TimerBar" unique_id=457806904]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 39.0
+offset_right = 30.0
+offset_bottom = 39.0
+mouse_filter = 2
+
+[node name="ServeBox" type="Control" parent="." unique_id=650258615]
+anchors_preset = 0
+offset_left = 151.0
+offset_top = 14.0
+offset_right = 207.0
+offset_bottom = 63.0
+script = ExtResource("4_0ip1g")
+
+[node name="Pizza" type="Control" parent="." unique_id=906177614]
+anchors_preset = 0
+offset_left = 128.0
+offset_top = 90.0
+offset_right = 192.0
+offset_bottom = 154.0
+script = ExtResource("2_g8uxm")
+
+[node name="Visual" type="Control" parent="Pizza" unique_id=227340299]
+anchors_preset = 0
+offset_right = 64.0
+offset_bottom = 64.0
+mouse_filter = 2
+
+[node name="Plate" type="TextureRect" parent="Pizza/Visual" unique_id=225943186]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_xsyy8")
+
+[node name="Dough" type="TextureRect" parent="Pizza/Visual" unique_id=1094010592]
+layout_mode = 0
+offset_right = 64.0
+offset_bottom = 64.0
+texture = ExtResource("3_kdutl")
+
+[node name="Toppings" type="Control" parent="Pizza/Visual" unique_id=595495821]
+anchors_preset = 0
+offset_right = 64.0
+offset_bottom = 64.0
+mouse_filter = 2
+
+[node name="DoughBowl" type="TextureRect" parent="." unique_id=986132269]
+layout_mode = 0
+offset_left = 94.0
+offset_top = 124.0
+offset_right = 158.0
+offset_bottom = 188.0
+script = ExtResource("5_f16ov")
+
+[node name="sprite" type="TextureRect" parent="DoughBowl" unique_id=1951196737]
+layout_mode = 0
+offset_left = -19.0
+offset_top = -17.0
+offset_right = 45.0
+offset_bottom = 47.0
+mouse_filter = 2
+texture = ExtResource("4_kdutl")
+
+[node name="Bowl_sauce" type="Control" parent="." unique_id=461096581]
+anchors_preset = 0
+offset_left = 83.0
+offset_top = 73.0
+offset_right = 104.0
+offset_bottom = 89.0
+script = ExtResource("7_f16ov")
+
+[node name="Bowl_cheese" type="Control" parent="." unique_id=550350497]
+anchors_preset = 0
+offset_left = 107.0
+offset_top = 73.0
+offset_right = 126.0
+offset_bottom = 89.0
+script = ExtResource("7_f16ov")
+kind = "cheese"
+
+[node name="Bowl_olive" type="Control" parent="." unique_id=871991289]
+anchors_preset = 0
+offset_left = 129.0
+offset_top = 73.0
+offset_right = 148.0
+offset_bottom = 89.0
+script = ExtResource("7_f16ov")
+kind = "olive"
+
+[node name="Bowl_mushroom" type="Control" parent="." unique_id=359796700]
+anchors_preset = 0
+offset_left = 172.0
+offset_top = 73.0
+offset_right = 190.0
+offset_bottom = 88.0
+script = ExtResource("7_f16ov")
+kind = "mushroom"
+
+[node name="Bowl_pepperoni" type="Control" parent="." unique_id=1725221911]
+anchors_preset = 0
+offset_left = 193.0
+offset_top = 73.0
+offset_right = 212.0
+offset_bottom = 89.0
+script = ExtResource("7_f16ov")
+kind = "pepperoni"
+
+[node name="Bowl_pepper" type="Control" parent="." unique_id=153395953]
+anchors_preset = 0
+offset_left = 215.0
+offset_top = 73.0
+offset_right = 233.0
+offset_bottom = 89.0
+script = ExtResource("7_f16ov")
+kind = "pepper"
+
+[node name="Bowl_onion" type="Control" parent="." unique_id=642421189]
+anchors_preset = 0
+offset_left = 86.0
+offset_top = 103.0
+offset_right = 106.0
+offset_bottom = 120.0
+script = ExtResource("7_f16ov")
+kind = "onion"
+
+[node name="Bowl_tomato" type="Control" parent="." unique_id=1439752880]
+anchors_preset = 0
+offset_left = 213.0
+offset_top = 105.0
+offset_right = 232.0
+offset_bottom = 119.0
+script = ExtResource("7_f16ov")
+kind = "tomato"
+
+[node name="Trash" type="Control" parent="." unique_id=1654354732]
+anchors_preset = 0
+offset_left = 21.0
+offset_top = 98.0
+offset_right = 53.0
+offset_bottom = 138.0
+script = ExtResource("11_efyc0")
