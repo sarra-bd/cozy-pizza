@@ -53,9 +53,17 @@ All the art is hand-drawn pixel art, and the game is made with [Godot](https://g
 - Game design, code, and pixel art: [your name]
 - Made with [Godot Engine](https://godotengine.org)
 - Pixel art drawn in [Krita](https://krita.org)
-- Sounds: [where you got each one, the author, and the license]
+- Sounds: [Soundly]
 
 ## License
 
-Code: [add a license, or write "All rights reserved"]
+
 Art and sounds: all rights reserved unless stated otherwise.
+ ##here's a demo video :
+ 
+
+https://github.com/user-attachments/assets/6ec5d221-84f4-41b8-b611-cec325cf84ea
+
+
+
+
