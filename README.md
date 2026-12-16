@@ -50,7 +50,7 @@ All the art is hand-drawn pixel art, and the game is made with [Godot](https://g
 
 ## Credits
 
-- Game design, code, and pixel art: [your name]
+- Game design, code, and pixel art: [Sara:me]
 - Made with [Godot Engine](https://godotengine.org)
 - Pixel art drawn in [Krita](https://krita.org)
 - Sounds: [Soundly]
